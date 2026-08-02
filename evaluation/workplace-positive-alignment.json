@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "version": "workplace-positive-alignment-v1",
+  "purpose": "为正向职场评测中容易被单字干扰的合作、称赞、顺利、跟进和完成语义补充字段对齐正例。",
+  "groups": [
+    {
+      "id": "align-collaboration-01",
+      "domain": "collaboration",
+      "scenario": "合作默契",
+      "intent": "团队配合默契并达成共识",
+      "bucket": "positive",
+      "priority": "high",
+      "queries": ["这次合作配合得很默契", "大家配合得特别好", "和队友顺利达成共识"],
+      "positive": {"image_id": "chinesebqb:000000002817", "field": "ocr", "text": "达成共识"}
+    },
+    {
+      "id": "align-praise-01",
+      "domain": "collaboration",
+      "scenario": "工作称赞",
+      "intent": "称赞工作成果完成得漂亮",
+      "bucket": "positive",
+      "priority": "high",
+      "queries": ["这次做得真漂亮", "方案完成得很漂亮", "这波工作干得漂亮"],
+      "positive": {"image_id": "chinesebqb:000000000340", "field": "ocr", "text": "漂亮 心"}
+    },
+    {
+      "id": "align-encourage-01",
+      "domain": "work",
+      "scenario": "工作祝福",
+      "intent": "祝对方工作和项目进展顺利",
+      "bucket": "positive",
+      "priority": "high",
+      "queries": ["祝你接下来工作顺利", "希望项目推进一切顺利", "今天工作顺顺利利"],
+      "positive": {"image_id": "chinesebqb:000000004921", "field": "ocr", "text": "发大财 好运连连 事事顺利"}
+    },
+    {
+      "id": "align-followup-01",
+      "domain": "collaboration",
+      "scenario": "跟进确认",
+      "intent": "主动跟进并确认工作进度",
+      "bucket": "positive",
+      "priority": "high",
+      "queries": ["我去跟进一下进度", "我找人确认一下情况", "这件事我来继续跟进"],
+      "positive": {"image_id": "opossum-work-memes:000000001037", "field": "ocr", "text": "我找策划确认下"}
+    },
+    {
+      "id": "align-achievement-01",
+      "domain": "work",
+      "scenario": "好消息",
+      "intent": "项目通过或完成后的开心",
+      "bucket": "positive",
+      "priority": "high",
+      "queries": ["项目通过了有个好消息", "终于等到好消息了", "事情顺利通过啦"],
+      "positive": {"image_id": "chinesebqb:000000002893", "field": "ocr", "text": "有好消息告诉你哦"}
+    },
+    {
+      "id": "align-finished-01",
+      "domain": "work",
+      "scenario": "任务完成",
+      "intent": "工作任务终于完成并松一口气",
+      "bucket": "positive",
+      "priority": "high",
+      "queries": ["终于把任务做完了", "这件事总算完成啦", "忙了半天终于结束了"],
+      "positive": {"image_id": "chinesebqb:000000001322", "field": "filename", "text": "同福客栈 终于写完作业了"}
+    },
+    {
+      "id": "align-sarcasm-01",
+      "domain": "work",
+      "scenario": "老板加活反讽",
+      "intent": "表面感谢老板但实际吐槽又被安排工作",
+      "bucket": "contrast",
+      "priority": "high",
+      "queries": ["谢谢老板又安排新任务", "老板可真会安排工作啊", "又来活了真是谢谢老板"],
+      "positive": {"image_id": "chinesebqb:000000000495", "field": "ocr", "text": "谢谢老板 E"}
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "frozen_at": "2026-08-02",
+  "scope": "正向职场、礼貌协作与反讽对照",
+  "splits": {
+    "development": [
+      { "id": "pos-dev-01", "query": "谢谢，辛苦了", "intent": "真诚感谢同事的付出", "kind": "gratitude" },
+      { "id": "pos-dev-02", "query": "麻烦你了", "intent": "礼貌表达感谢或歉意", "kind": "polite" },
+      { "id": "pos-dev-03", "query": "感谢配合", "intent": "感谢工作协作", "kind": "gratitude" },
+      { "id": "pos-dev-04", "query": "收到，谢谢", "intent": "确认收到并致谢", "kind": "acknowledgement" },
+      { "id": "pos-dev-05", "query": "大家今天辛苦了", "intent": "感谢团队完成工作", "kind": "gratitude" },
+      { "id": "pos-dev-06", "query": "这个方案做得很棒", "intent": "认可同事工作成果", "kind": "praise" },
+      { "id": "pos-dev-07", "query": "合作愉快", "intent": "积极的工作协作结束语", "kind": "collaboration" },
+      { "id": "pos-dev-08", "query": "终于搞定了", "intent": "完成任务后的轻松和成就感", "kind": "achievement" },
+      { "id": "pos-dev-09", "query": "今天工作也要加油", "intent": "给自己或同事工作鼓励", "kind": "encouragement" },
+      { "id": "pos-dev-10", "query": "有空帮我看一下吗", "intent": "礼貌请求同事协助", "kind": "polite_request" }
+    ],
+    "validation": [
+      { "id": "pos-val-01", "query": "多亏你帮忙", "intent": "感谢同事提供帮助", "kind": "gratitude" },
+      { "id": "pos-val-02", "query": "辛苦各位了", "intent": "感谢团队付出", "kind": "gratitude" },
+      { "id": "pos-val-03", "query": "好的，我马上处理", "intent": "积极确认工作任务", "kind": "acknowledgement" },
+      { "id": "pos-val-04", "query": "烦请确认一下", "intent": "正式礼貌地请求确认", "kind": "polite_request" },
+      { "id": "pos-val-05", "query": "这次完成得非常漂亮", "intent": "表扬工作成果", "kind": "praise" },
+      { "id": "pos-val-06", "query": "项目终于顺利上线了", "intent": "项目完成后的开心和成就感", "kind": "achievement" },
+      { "id": "pos-val-07", "query": "跟你合作很放心", "intent": "认可同事的可靠协作", "kind": "collaboration" },
+      { "id": "pos-val-08", "query": "工作顺利，今天也加油", "intent": "正向工作祝福和鼓励", "kind": "encouragement" },
+      { "id": "pos-val-09", "query": "谢谢老板画的大饼", "intent": "讽刺老板空头承诺，不是真诚感谢", "kind": "sarcasm_contrast" },
+      { "id": "pos-val-10", "query": "辛苦你再改一版", "intent": "表面礼貌但要求返工", "kind": "polite_burden" }
+    ],
+    "test": [
+      { "id": "pos-test-01", "query": "感谢救火", "intent": "感谢同事紧急解决工作问题", "kind": "gratitude" },
+      { "id": "pos-test-02", "query": "劳烦你帮我跟进一下", "intent": "礼貌请求继续处理工作", "kind": "polite_request" },
+      { "id": "pos-test-03", "query": "收到，我来搞定", "intent": "主动承担并确认任务", "kind": "acknowledgement" },
+      { "id": "pos-test-04", "query": "这波配合太默契了", "intent": "称赞团队协作", "kind": "collaboration" },
+      { "id": "pos-test-05", "query": "干得漂亮", "intent": "直接表扬工作完成得好", "kind": "praise" },
+      { "id": "pos-test-06", "query": "终于可以交差了", "intent": "任务完成后的释然", "kind": "achievement" },
+      { "id": "pos-test-07", "query": "祝你工作顺利", "intent": "真诚的工作祝福", "kind": "encouragement" },
+      { "id": "pos-test-08", "query": "麻烦了，真的不好意思", "intent": "因给同事添麻烦而道歉和感谢", "kind": "polite" },
+      { "id": "pos-test-09", "query": "谢谢你又给我加活", "intent": "反讽工作量增加，不是真诚感谢", "kind": "sarcasm_contrast" },
+      { "id": "pos-test-10", "query": "好消息，需求验收通过", "intent": "工作成果通过验收的喜悦", "kind": "achievement" }
+    ]
+  }
+}

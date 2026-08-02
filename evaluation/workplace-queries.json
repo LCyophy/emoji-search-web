@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "frozen_at": "2026-08-02",
+  "scope": "中文表情包职场语义搜索",
+  "splits": {
+    "development": [
+      { "id": "dev-01", "query": "社畜", "intent": "疲惫的打工人", "kind": "slang" },
+      { "id": "dev-02", "query": "上班", "intent": "上班或不想上班", "kind": "direct" },
+      { "id": "dev-03", "query": "工作", "intent": "工作场景", "kind": "direct" },
+      { "id": "dev-04", "query": "下班", "intent": "结束工作准备回家", "kind": "direct" },
+      { "id": "dev-05", "query": "放假", "intent": "假期和休息", "kind": "direct" },
+      { "id": "dev-06", "query": "又要去公司卖命了", "intent": "被迫上班和疲惫", "kind": "implicit" },
+      { "id": "dev-07", "query": "今天不想搬砖", "intent": "不想工作", "kind": "slang" },
+      { "id": "dev-08", "query": "什么时候才能回家", "intent": "盼望下班回家", "kind": "implicit" },
+      { "id": "dev-09", "query": "周末终于可以躺平了", "intent": "周末休息放松", "kind": "slang" },
+      { "id": "dev-10", "query": "想请一天假休息", "intent": "请假休息", "kind": "implicit" },
+      { "id": "dev-11", "query": "被老板压榨的一天", "intent": "老板压迫和工作疲惫", "kind": "implicit" },
+      { "id": "dev-12", "query": "工位上灵魂出窍", "intent": "上班走神和极度疲惫", "kind": "metaphor" },
+      { "id": "dev-13", "query": "假期结束不想回公司", "intent": "假期结束抗拒上班", "kind": "implicit" },
+      { "id": "dev-14", "query": "到点赶紧跑路", "intent": "到点下班离开公司", "kind": "slang" },
+      { "id": "dev-15", "query": "牛马的一天", "intent": "辛苦工作的打工人", "kind": "slang" }
+    ],
+    "validation": [
+      { "id": "val-01", "query": "打工人打工魂", "intent": "自嘲式努力工作", "kind": "slang" },
+      { "id": "val-02", "query": "一想到明天要上班就难受", "intent": "抗拒第二天上班", "kind": "implicit" },
+      { "id": "val-03", "query": "老板又开始画饼了", "intent": "老板空头承诺", "kind": "slang" },
+      { "id": "val-04", "query": "这个班是一天也上不下去了", "intent": "强烈不想继续工作", "kind": "implicit" },
+      { "id": "val-05", "query": "开会的时候人已经没了", "intent": "开会走神疲惫", "kind": "metaphor" },
+      { "id": "val-06", "query": "一到工位就想睡觉", "intent": "工作时困倦", "kind": "implicit" },
+      { "id": "val-07", "query": "工资没到心先碎了", "intent": "薪资焦虑和委屈", "kind": "metaphor" },
+      { "id": "val-08", "query": "下班一分钟都不能等", "intent": "急切下班", "kind": "implicit" },
+      { "id": "val-09", "query": "周一早上生无可恋", "intent": "周一上班痛苦", "kind": "implicit" },
+      { "id": "val-10", "query": "带薪拉屎也是上班内容", "intent": "摸鱼和职场自嘲", "kind": "slang" },
+      { "id": "val-11", "query": "今天适合摸鱼", "intent": "工作中偷懒", "kind": "slang" },
+      { "id": "val-12", "query": "终于熬到周五", "intent": "期待周末和休息", "kind": "implicit" },
+      { "id": "val-13", "query": "加班加到怀疑人生", "intent": "过度加班和崩溃", "kind": "implicit" },
+      { "id": "val-14", "query": "领导一来我就假装忙", "intent": "职场摸鱼被领导发现", "kind": "implicit" },
+      { "id": "val-15", "query": "只要不工作什么都好说", "intent": "逃避工作", "kind": "implicit" }
+    ],
+    "test": [
+      { "id": "test-01", "query": "早八人早八魂早八都是人上人", "intent": "早起上班或上课的自嘲", "kind": "slang" },
+      { "id": "test-02", "query": "我的工位只是肉体寄存处", "intent": "上班灵魂出窍", "kind": "metaphor" },
+      { "id": "test-03", "query": "邮件一响心就凉了", "intent": "收到工作消息的焦虑", "kind": "metaphor" },
+      { "id": "test-04", "query": "需求又改了", "intent": "工作需求反复修改的崩溃", "kind": "implicit" },
+      { "id": "test-05", "query": "这破班谁爱上谁上", "intent": "厌恶和拒绝上班", "kind": "slang" },
+      { "id": "test-06", "query": "今天也是给资本家添砖加瓦", "intent": "给老板打工的自嘲", "kind": "metaphor" },
+      { "id": "test-07", "query": "假装很忙其实在等下班", "intent": "摸鱼等待下班", "kind": "implicit" },
+      { "id": "test-08", "query": "闹钟响起的那一刻我裂开了", "intent": "起床上班的痛苦", "kind": "metaphor" },
+      { "id": "test-09", "query": "放假前最后一个下午", "intent": "等待假期的兴奋和摸鱼", "kind": "implicit" },
+      { "id": "test-10", "query": "工牌一摘谁也不爱", "intent": "下班后拒绝工作", "kind": "metaphor" },
+      { "id": "test-11", "query": "会上唯唯诺诺会后骂骂咧咧", "intent": "职场会议中的压抑和抱怨", "kind": "implicit" },
+      { "id": "test-12", "query": "绩效沟通现场", "intent": "绩效考核的紧张或不满", "kind": "implicit" },
+      { "id": "test-13", "query": "老板说公司是我家", "intent": "讽刺老板要求奉献", "kind": "implicit" },
+      { "id": "test-14", "query": "午休结束像渡劫", "intent": "不愿结束休息继续工作", "kind": "metaphor" },
+      { "id": "test-15", "query": "准点下班有错吗", "intent": "坚持按时下班", "kind": "implicit" }
+    ]
+  }
+}

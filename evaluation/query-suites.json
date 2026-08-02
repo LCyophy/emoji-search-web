@@ -1,0 +1,32 @@
+{
+    "schema_version":  1,
+    "suites":  [
+                   {
+                       "id":  "workplace-negative-and-slang",
+                       "path":  "workplace-queries.json",
+                       "query_count":  45,
+                       "purpose":  "厌班、黑话、隐喻、反讽和直接职场主题"
+                   },
+                   {
+                       "id":  "workplace-positive-and-polite",
+                       "path":  "workplace-positive-queries.json",
+                       "query_count":  30,
+                       "purpose":  "感谢、礼貌请求、确认、表扬、协作、鼓励、完成感和语用对照"
+                   },
+                   {
+                       "id":  "general-capability-replay",
+                       "path":  "general-replay-queries.json",
+                       "query_count":  300,
+                       "status":  "frozen_generated_anchors",
+                       "purpose":  "约束学生非职场基础检索能力不漂移"
+                   },
+                   {
+                       "id":  "chat-workplace-post-distillation-selftest",
+                       "path":  "chat-workplace-selftest.json",
+                       "query_count":  60,
+                       "status":  "post_training_blind_test",
+                       "purpose":  "工作、摸鱼、同事闲聊场景的单词、短语和句子各 20 条；不得回流本轮训练"
+                   }
+               ],
+    "hard_rule":  "任何通用能力硬门槛失败，不得替换生产学生模型"
+}

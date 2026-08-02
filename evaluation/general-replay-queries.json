@@ -1,0 +1,3608 @@
+{
+  "schema_version": 1,
+  "frozen_at": "2026-08-02",
+  "purpose": "防止职场蒸馏破坏非职场基础检索；已知正例用于回归下界",
+  "image_group_must_be_excluded_from_training": true,
+  "queries": [
+    {
+      "id": "general-0001",
+      "split": "validation",
+      "query": "HOI",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000004249",
+      "category": "腾讯与老千妈",
+      "output_path": "images/0000/000000004249.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004249"
+      ]
+    },
+    {
+      "id": "general-0002",
+      "split": "test",
+      "query": "boy",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000003846",
+      "category": "059 Couple Head 沙雕情侣头像",
+      "output_path": "images/0000/000000003846.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003846"
+      ]
+    },
+    {
+      "id": "general-0003",
+      "split": "test",
+      "query": "开饭了开饭了 OIaO O1a0 ouao Qtan Qta0 QEaD Q3B0",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000003191",
+      "category": "Altman 奥特曼",
+      "output_path": "images/0000/000000003191.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000003191"
+      ]
+    },
+    {
+      "id": "general-0004",
+      "split": "validation",
+      "query": "我先睡了",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000002680",
+      "category": "TomAndJerry 猫和老鼠",
+      "output_path": "images/0000/000000002680.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000002680"
+      ]
+    },
+    {
+      "id": "general-0005",
+      "split": "test",
+      "query": "浏览器 十年变化",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000004072",
+      "category": "WebBrowser 浏览器",
+      "output_path": "images/0000/000000004072.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004072"
+      ]
+    },
+    {
+      "id": "general-0006",
+      "split": "test",
+      "query": "给大佬点烟",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000005672",
+      "category": "README",
+      "output_path": "images/0000/000000005672.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005672"
+      ]
+    },
+    {
+      "id": "general-0007",
+      "split": "test",
+      "query": "完了完",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000003110",
+      "category": "Altman 奥特曼",
+      "output_path": "images/0000/000000003110.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003110"
+      ]
+    },
+    {
+      "id": "general-0008",
+      "split": "validation",
+      "query": "艾伦·耶格尔傅",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000004757",
+      "category": "AttackOnTitan 进击的巨人",
+      "output_path": "images/0000/000000004757.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004757"
+      ]
+    },
+    {
+      "id": "general-0009",
+      "split": "validation",
+      "query": "我真是个小机灵鬼 淘气 号导训 导导训 早导训 ND M 号异训 早异洲 导异训",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000000307",
+      "category": "CuteGirl 可爱的女孩纸👧",
+      "output_path": "images/0000/000000000307.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000000307"
+      ]
+    },
+    {
+      "id": "general-0010",
+      "split": "test",
+      "query": "大坏蛋咬你",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000000631",
+      "category": "Cat 是喵星人啦🐱",
+      "output_path": "images/0000/000000000631.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000000631"
+      ]
+    },
+    {
+      "id": "general-0011",
+      "split": "test",
+      "query": "这几年里，我窝囊过，也窝囊 囊过，窝囊过，也窝囊过 过，也窝囊过，窝囊过，也窝",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000005661",
+      "category": "109 Opossum 负鼠",
+      "output_path": "images/0000/000000005661.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005661"
+      ]
+    },
+    {
+      "id": "general-0012",
+      "split": "test",
+      "query": "舒服",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000000879",
+      "category": "Golden Curator Panda金馆长熊猫🐼",
+      "output_path": "images/0000/000000000879.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000000879"
+      ]
+    },
+    {
+      "id": "general-0013",
+      "split": "validation",
+      "query": "坚定情绪",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000003659",
+      "category": "CatEyesThreeSisters 猫眼三姐妹",
+      "output_path": "images/0000/000000003659.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003659"
+      ]
+    },
+    {
+      "id": "general-0014",
+      "split": "test",
+      "query": "G Q 2 webwxgetmsgimg 5",
+      "kind": "bilingual",
+      "image_id": "chinesebqb:000000001605",
+      "category": "Chicken 小幺鸡🐔",
+      "output_path": "images/0000/000000001605.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000001605"
+      ]
+    },
+    {
+      "id": "general-0015",
+      "split": "validation",
+      "query": "表情包表情",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000002566",
+      "category": "WhiteVillain 白色小人👶🏻",
+      "output_path": "images/0000/000000002566.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000002566"
+      ]
+    },
+    {
+      "id": "general-0016",
+      "split": "test",
+      "query": "Loading.",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000005772",
+      "category": "img",
+      "output_path": "images/0000/000000005772.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005772"
+      ]
+    },
+    {
+      "id": "general-0017",
+      "split": "validation",
+      "query": "大鼓",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000004292",
+      "category": "TuHi 土嗨",
+      "output_path": "images/0000/000000004292.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000004292"
+      ]
+    },
+    {
+      "id": "general-0018",
+      "split": "test",
+      "query": "民我",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000001747",
+      "category": "Penguin 沙雕企鹅🐧",
+      "output_path": "images/0000/000000001747.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000001747"
+      ]
+    },
+    {
+      "id": "general-0019",
+      "split": "validation",
+      "query": "是喵星人啦 痴呆猫",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000000622",
+      "category": "Cat 是喵星人啦🐱",
+      "output_path": "images/0000/000000000622.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000000622"
+      ]
+    },
+    {
+      "id": "general-0020",
+      "split": "test",
+      "query": "挺秃然的 0",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000001463",
+      "category": "Programmer 程序员",
+      "output_path": "images/0000/000000001463.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000001463"
+      ]
+    },
+    {
+      "id": "general-0021",
+      "split": "validation",
+      "query": "黑人和棺材都为你准备好了",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000004154",
+      "category": "NegroCarryingACoffin 黑人抬棺",
+      "output_path": "images/0000/000000004154.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000004154"
+      ]
+    },
+    {
+      "id": "general-0022",
+      "split": "validation",
+      "query": "前排装逼 混个脸熟",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000003125",
+      "category": "Altman 奥特曼",
+      "output_path": "images/0000/000000003125.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003125"
+      ]
+    },
+    {
+      "id": "general-0023",
+      "split": "validation",
+      "query": "我真的肝不动了 修复",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000004547",
+      "category": "BeiFang 北方栖姬",
+      "output_path": "images/0000/000000004547.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004547"
+      ]
+    },
+    {
+      "id": "general-0024",
+      "split": "validation",
+      "query": "网格",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000001643",
+      "category": "Pigeon 鸽子🕊",
+      "output_path": "images/0000/000000001643.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000001643"
+      ]
+    },
+    {
+      "id": "general-0025",
+      "split": "validation",
+      "query": "咯咯咯咯",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000002926",
+      "category": "TomAndJerry 猫和老鼠",
+      "output_path": "images/0000/000000002926.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000002926"
+      ]
+    },
+    {
+      "id": "general-0026",
+      "split": "validation",
+      "query": "木地板",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000003597",
+      "category": "Squirtle 杰尼龟",
+      "output_path": "images/0000/000000003597.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003597"
+      ]
+    },
+    {
+      "id": "general-0027",
+      "split": "test",
+      "query": "是喵星人啦 那个吗猫",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000000667",
+      "category": "Cat 是喵星人啦🐱",
+      "output_path": "images/0000/000000000667.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000000667"
+      ]
+    },
+    {
+      "id": "general-0028",
+      "split": "test",
+      "query": "Bye. bitch",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000002841",
+      "category": "TomAndJerry 猫和老鼠",
+      "output_path": "images/0000/000000002841.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000002841"
+      ]
+    },
+    {
+      "id": "general-0029",
+      "split": "validation",
+      "query": "老实巴交",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000001030",
+      "category": "Golden Curator Panda金馆长熊猫🐼",
+      "output_path": "images/0000/000000001030.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000001030"
+      ]
+    },
+    {
+      "id": "general-0030",
+      "split": "test",
+      "query": "黑熊",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000000490",
+      "category": "KumamotoBear 熊本熊🐻",
+      "output_path": "images/0000/000000000490.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000000490"
+      ]
+    },
+    {
+      "id": "general-0031",
+      "split": "test",
+      "query": "チラッ Suica",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000001684",
+      "category": "Penguin 沙雕企鹅🐧",
+      "output_path": "images/0000/000000001684.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000001684"
+      ]
+    },
+    {
+      "id": "general-0032",
+      "split": "test",
+      "query": "傻猪猪 Na 傻猪豬",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000000364",
+      "category": "CuteGirl 可爱的女孩纸👧",
+      "output_path": "images/0000/000000000364.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000000364"
+      ]
+    },
+    {
+      "id": "general-0033",
+      "split": "validation",
+      "query": "喷雾瓶",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000001090",
+      "category": "spray 喷雾🚿",
+      "output_path": "images/0000/000000001090.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000001090"
+      ]
+    },
+    {
+      "id": "general-0034",
+      "split": "validation",
+      "query": "动漫女孩",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000004174",
+      "category": "Aqua阿库娅",
+      "output_path": "images/0000/000000004174.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004174"
+      ]
+    },
+    {
+      "id": "general-0035",
+      "split": "test",
+      "query": "蓝色眼睛",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000000027",
+      "category": "Contribution 贡献 万恶vtb",
+      "output_path": "images/0000/000000000027.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000000027"
+      ]
+    },
+    {
+      "id": "general-0036",
+      "split": "test",
+      "query": "无动作",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005551",
+      "category": "JensenHuang 黄仁勋🧩",
+      "output_path": "images/0000/000000005551.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000005551"
+      ]
+    },
+    {
+      "id": "general-0037",
+      "split": "test",
+      "query": "小胖男孩 我走啦",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000001212",
+      "category": "TATANBQB",
+      "output_path": "images/0000/000000001212.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000001212"
+      ]
+    },
+    {
+      "id": "general-0038",
+      "split": "validation",
+      "query": "宠物健康",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005570",
+      "category": "105 BlackMythWuKong 黑神话悟空🐒",
+      "output_path": "images/0000/000000005570.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005570"
+      ]
+    },
+    {
+      "id": "general-0039",
+      "split": "validation",
+      "query": "你妈的 王紫薇",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000005736",
+      "category": "chinesebqb md PaiYiPai 微信拍一拍👋 assets",
+      "output_path": "images/0000/000000005736.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005736"
+      ]
+    },
+    {
+      "id": "general-0040",
+      "split": "test",
+      "query": "吃不下",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005651",
+      "category": "109 Opossum 负鼠",
+      "output_path": "images/0000/000000005651.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005651"
+      ]
+    },
+    {
+      "id": "general-0041",
+      "split": "validation",
+      "query": "国庆去哪玩~",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000005389",
+      "category": "NationalDay 国庆节",
+      "output_path": "images/0000/000000005389.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000005389"
+      ]
+    },
+    {
+      "id": "general-0042",
+      "split": "validation",
+      "query": "05:18我瘦我先走了 电2 188 8151我瘦我先走了 生印 0778我瘦我先走了 112 08:85我瘦我先走了",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000000485",
+      "category": "KumamotoBear 熊本熊🐻",
+      "output_path": "images/0000/000000000485.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000000485"
+      ]
+    },
+    {
+      "id": "general-0043",
+      "split": "test",
+      "query": "美少女战士 嗷心好痛",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000005018",
+      "category": "SailorMoon 美少女战士",
+      "output_path": "images/0000/000000005018.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005018"
+      ]
+    },
+    {
+      "id": "general-0044",
+      "split": "test",
+      "query": "震惊感",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005205",
+      "category": "LiAn 李安",
+      "output_path": "images/0000/000000005205.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005205"
+      ]
+    },
+    {
+      "id": "general-0045",
+      "split": "validation",
+      "query": "爷又快乐咯",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000003618",
+      "category": "Squirtle 杰尼龟",
+      "output_path": "images/0000/000000003618.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003618"
+      ]
+    },
+    {
+      "id": "general-0046",
+      "split": "test",
+      "query": "小熊图案",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000003349",
+      "category": "WhatToWear 穿什么",
+      "output_path": "images/0000/000000003349.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000003349"
+      ]
+    },
+    {
+      "id": "general-0047",
+      "split": "validation",
+      "query": "喵~~~tuei~! 3$",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000000020",
+      "category": "Contribution 贡献",
+      "output_path": "images/0000/000000000020.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000000020"
+      ]
+    },
+    {
+      "id": "general-0048",
+      "split": "test",
+      "query": "中午好",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000004013",
+      "category": "KeNan 柯南",
+      "output_path": "images/0000/000000004013.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004013"
+      ]
+    },
+    {
+      "id": "general-0049",
+      "split": "validation",
+      "query": "合同",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000004232",
+      "category": "腾讯与老千妈",
+      "output_path": "images/0000/000000004232.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004232"
+      ]
+    },
+    {
+      "id": "general-0050",
+      "split": "validation",
+      "query": "好感",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000001831",
+      "category": "WhiteVillain 白色小人👶🏻",
+      "output_path": "images/0000/000000001831.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000001831"
+      ]
+    },
+    {
+      "id": "general-0051",
+      "split": "test",
+      "query": "早上好 名侦探 柯南",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000004028",
+      "category": "KeNan 柯南",
+      "output_path": "images/0000/000000004028.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004028"
+      ]
+    },
+    {
+      "id": "general-0052",
+      "split": "validation",
+      "query": "现在还不是睡得跟死猪一样 个个不是很牛逼的吗？",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000000882",
+      "category": "Golden Curator Panda金馆长熊猫🐼",
+      "output_path": "images/0000/000000000882.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000000882"
+      ]
+    },
+    {
+      "id": "general-0053",
+      "split": "test",
+      "query": "王冰冰 不是很像理你们",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000004874",
+      "category": "Wangbingbing 王冰冰",
+      "output_path": "images/0000/000000004874.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004874"
+      ]
+    },
+    {
+      "id": "general-0054",
+      "split": "test",
+      "query": "110吗？有人欺负我",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000004410",
+      "category": "BeiFang 北方栖姬",
+      "output_path": "images/0000/000000004410.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004410"
+      ]
+    },
+    {
+      "id": "general-0055",
+      "split": "validation",
+      "query": "小孩发型",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000000402",
+      "category": "CuteBoy 可爱男孩纸👶",
+      "output_path": "images/0000/000000000402.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000000402"
+      ]
+    },
+    {
+      "id": "general-0056",
+      "split": "validation",
+      "query": "那你会把義捧在 美心里吗",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000001355",
+      "category": "Emoji 表情符号",
+      "output_path": "images/0000/000000001355.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000001355"
+      ]
+    },
+    {
+      "id": "general-0057",
+      "split": "validation",
+      "query": "驾驶舱",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005407",
+      "category": "Tu 那年那兔那些事",
+      "output_path": "images/0000/000000005407.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005407"
+      ]
+    },
+    {
+      "id": "general-0058",
+      "split": "validation",
+      "query": "A 6",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000000229",
+      "category": "CuteGirl 可爱的女孩纸👧",
+      "output_path": "images/0000/000000000229.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000000229"
+      ]
+    },
+    {
+      "id": "general-0059",
+      "split": "test",
+      "query": "华丽服饰",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005520",
+      "category": "EmpressesInThePalace 甄嬛传💃",
+      "output_path": "images/0000/000000005520.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000005520"
+      ]
+    },
+    {
+      "id": "general-0060",
+      "split": "test",
+      "query": "我大雄今天就是要刁难你胖虎",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000000454",
+      "category": "Tiger 胖虎🐯",
+      "output_path": "images/0000/000000000454.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000000454"
+      ]
+    },
+    {
+      "id": "general-0061",
+      "split": "validation",
+      "query": "女孩子就要酷一点",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000005076",
+      "category": "SailorMoon 美少女战士",
+      "output_path": "images/0000/000000005076.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005076"
+      ]
+    },
+    {
+      "id": "general-0062",
+      "split": "test",
+      "query": "你还是处男吗？ 令=",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000004452",
+      "category": "BeiFang 北方栖姬",
+      "output_path": "images/0000/000000004452.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004452"
+      ]
+    },
+    {
+      "id": "general-0063",
+      "split": "validation",
+      "query": "沙雕情侣头像 狗",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000003845",
+      "category": "059 Couple Head 沙雕情侣头像",
+      "output_path": "images/0000/000000003845.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003845"
+      ]
+    },
+    {
+      "id": "general-0064",
+      "split": "validation",
+      "query": "走旅旗者，我们要去摧毁提瓦特 了讯",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000005312",
+      "category": "GenShin 原神",
+      "output_path": "images/0000/000000005312.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005312"
+      ]
+    },
+    {
+      "id": "general-0065",
+      "split": "validation",
+      "query": "like you I will find someone AT5E",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000003677",
+      "category": "CatEyesThreeSisters 猫眼三姐妹",
+      "output_path": "images/0000/000000003677.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003677"
+      ]
+    },
+    {
+      "id": "general-0066",
+      "split": "validation",
+      "query": "疑惑的图像",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000003865",
+      "category": "MurCat Mur猫😺",
+      "output_path": "images/0000/000000003865.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003865"
+      ]
+    },
+    {
+      "id": "general-0067",
+      "split": "test",
+      "query": "共产主义",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005401",
+      "category": "Tu 那年那兔那些事",
+      "output_path": "images/0000/000000005401.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005401"
+      ]
+    },
+    {
+      "id": "general-0068",
+      "split": "validation",
+      "query": "天然翔荷精事",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000004156",
+      "category": "NegroCarryingACoffin 黑人抬棺",
+      "output_path": "images/0000/000000004156.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004156"
+      ]
+    },
+    {
+      "id": "general-0069",
+      "split": "test",
+      "query": "程序员专属表情包 21",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000000058",
+      "category": "Contribution 贡献",
+      "output_path": "images/0000/000000000058.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000000058"
+      ]
+    },
+    {
+      "id": "general-0070",
+      "split": "test",
+      "query": "呼叫老阿姨！",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000001004",
+      "category": "Golden Curator Panda金馆长熊猫🐼",
+      "output_path": "images/0000/000000001004.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000001004"
+      ]
+    },
+    {
+      "id": "general-0071",
+      "split": "test",
+      "query": "心心 YouMe",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000003719",
+      "category": "AllHeart 全是心心",
+      "output_path": "images/0000/000000003719.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003719"
+      ]
+    },
+    {
+      "id": "general-0072",
+      "split": "test",
+      "query": "来个人理理我呀 人呢？ 好寂宾 好恐怖哦 h",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000004480",
+      "category": "BeiFang 北方栖姬",
+      "output_path": "images/0000/000000004480.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004480"
+      ]
+    },
+    {
+      "id": "general-0073",
+      "split": "validation",
+      "query": "滑倒的表情",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000004750",
+      "category": "AttackOnTitan 进击的巨人",
+      "output_path": "images/0000/000000004750.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004750"
+      ]
+    },
+    {
+      "id": "general-0074",
+      "split": "test",
+      "query": "转发这个杨超越 不管什么考试都会过",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000004939",
+      "category": "Yangchaoyue 杨超越",
+      "output_path": "images/0000/000000004939.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004939"
+      ]
+    },
+    {
+      "id": "general-0075",
+      "split": "validation",
+      "query": "先到先得",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000003835",
+      "category": "058 2020Coronavirus 冠状病毒",
+      "output_path": "images/0000/000000003835.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003835"
+      ]
+    },
+    {
+      "id": "general-0076",
+      "split": "validation",
+      "query": "棒球棒",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000000461",
+      "category": "Tiger 胖虎🐯",
+      "output_path": "images/0000/000000000461.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000000461"
+      ]
+    },
+    {
+      "id": "general-0077",
+      "split": "test",
+      "query": "马保国 闪电五连鞭天下武功唯快不破",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000004697",
+      "category": "mabaoguo 马保国",
+      "output_path": "images/0000/000000004697.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004697"
+      ]
+    },
+    {
+      "id": "general-0078",
+      "split": "validation",
+      "query": "怕你啊 6",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000004721",
+      "category": "WuGang 吴刚",
+      "output_path": "images/0000/000000004721.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004721"
+      ]
+    },
+    {
+      "id": "general-0079",
+      "split": "validation",
+      "query": "战争象征",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005410",
+      "category": "Tu 那年那兔那些事",
+      "output_path": "images/0000/000000005410.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005410"
+      ]
+    },
+    {
+      "id": "general-0080",
+      "split": "test",
+      "query": "啊 可爱到窒息",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000002670",
+      "category": "TomAndJerry 猫和老鼠",
+      "output_path": "images/0000/000000002670.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000002670"
+      ]
+    },
+    {
+      "id": "general-0081",
+      "split": "test",
+      "query": "door",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005491",
+      "category": "Friends 老友记",
+      "output_path": "images/0000/000000005491.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005491"
+      ]
+    },
+    {
+      "id": "general-0082",
+      "split": "validation",
+      "query": "原神 没我你啥也不是",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000005294",
+      "category": "GenShin 原神",
+      "output_path": "images/0000/000000005294.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005294"
+      ]
+    },
+    {
+      "id": "general-0083",
+      "split": "validation",
+      "query": "ctm) cm)",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000001104",
+      "category": "Playing 演奏🎻",
+      "output_path": "images/0000/000000001104.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000001104"
+      ]
+    },
+    {
+      "id": "general-0084",
+      "split": "validation",
+      "query": "暗中观察",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000000133",
+      "category": "Funny 滑稽大佬😏",
+      "output_path": "images/0000/000000000133.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000000133"
+      ]
+    },
+    {
+      "id": "general-0085",
+      "split": "validation",
+      "query": "同福客栈 你等会啊我先看看书",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000001237",
+      "category": "TongfuInn 同福客栈🏫",
+      "output_path": "images/0000/000000001237.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000001237"
+      ]
+    },
+    {
+      "id": "general-0086",
+      "split": "test",
+      "query": "7 0IY专 进击的巨人 戴拿",
+      "kind": "bilingual",
+      "image_id": "chinesebqb:000000004738",
+      "category": "AttackOnTitan 进击的巨人",
+      "output_path": "images/0000/000000004738.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000004738"
+      ]
+    },
+    {
+      "id": "general-0087",
+      "split": "test",
+      "query": "神色慌張鞠躬道歉 「港獨』大敗走 我們知我們错了 我們知我們錯",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000003472",
+      "category": "AntiHongKongIndependence 反港独",
+      "output_path": "images/0000/000000003472.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000003472"
+      ]
+    },
+    {
+      "id": "general-0088",
+      "split": "validation",
+      "query": "我已经在鹿上了。",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000001644",
+      "category": "Pigeon 鸽子🕊",
+      "output_path": "images/0000/000000001644.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000001644"
+      ]
+    },
+    {
+      "id": "general-0089",
+      "split": "validation",
+      "query": "声 你 的 天 尬 情 说 聊P 吗 日 C R HUE",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000005683",
+      "category": "README",
+      "output_path": "images/0000/000000005683.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005683"
+      ]
+    },
+    {
+      "id": "general-0090",
+      "split": "test",
+      "query": "好 A",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000003980",
+      "category": "KeNan 柯南",
+      "output_path": "images/0000/000000003980.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003980"
+      ]
+    },
+    {
+      "id": "general-0091",
+      "split": "test",
+      "query": "对公主怎能如此无礼呢？",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000005075",
+      "category": "SailorMoon 美少女战士",
+      "output_path": "images/0000/000000005075.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005075"
+      ]
+    },
+    {
+      "id": "general-0092",
+      "split": "validation",
+      "query": "复杂的事情简单做 简单的事情我不想做",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000005666",
+      "category": "109 Opossum 负鼠",
+      "output_path": "images/0000/000000005666.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005666"
+      ]
+    },
+    {
+      "id": "general-0093",
+      "split": "test",
+      "query": "谦卑",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000001466",
+      "category": "Programmer 程序员",
+      "output_path": "images/0000/000000001466.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000001466"
+      ]
+    },
+    {
+      "id": "general-0094",
+      "split": "test",
+      "query": "化妆工具",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005522",
+      "category": "EmpressesInThePalace 甄嬛传💃",
+      "output_path": "images/0000/000000005522.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005522"
+      ]
+    },
+    {
+      "id": "general-0095",
+      "split": "test",
+      "query": "你要起飛呀",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000001256",
+      "category": "TongfuInn 同福客栈🏫",
+      "output_path": "images/0000/000000001256.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000001256"
+      ]
+    },
+    {
+      "id": "general-0096",
+      "split": "test",
+      "query": "锦鲤",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000004714",
+      "category": "GuiMie 鬼灭之刃",
+      "output_path": "images/0000/000000004714.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004714"
+      ]
+    },
+    {
+      "id": "general-0097",
+      "split": "validation",
+      "query": "杰尼龟 我恰柠檬",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000003614",
+      "category": "Squirtle 杰尼龟",
+      "output_path": "images/0000/000000003614.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003614"
+      ]
+    },
+    {
+      "id": "general-0098",
+      "split": "validation",
+      "query": "起加油",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000003926",
+      "category": "KeNan 柯南",
+      "output_path": "images/0000/000000003926.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003926"
+      ]
+    },
+    {
+      "id": "general-0099",
+      "split": "validation",
+      "query": "JOJO的奇妙冒险 你的下一句是在下输了",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000004199",
+      "category": "JOJO的奇妙冒险",
+      "output_path": "images/0000/000000004199.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004199"
+      ]
+    },
+    {
+      "id": "general-0100",
+      "split": "test",
+      "query": "台阶",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000004779",
+      "category": "ChineseNewYear 中国春节",
+      "output_path": "images/0000/000000004779.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004779"
+      ]
+    },
+    {
+      "id": "general-0101",
+      "split": "validation",
+      "query": "没事了我先挂了拜拜 日",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000003504",
+      "category": "Call 打电话",
+      "output_path": "images/0000/000000003504.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003504"
+      ]
+    },
+    {
+      "id": "general-0102",
+      "split": "test",
+      "query": "心心 地图心",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000003711",
+      "category": "AllHeart 全是心心",
+      "output_path": "images/0000/000000003711.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003711"
+      ]
+    },
+    {
+      "id": "general-0103",
+      "split": "test",
+      "query": "不恋着",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000000758",
+      "category": "PigPecs 小猪佩奇👑",
+      "output_path": "images/0000/000000000758.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000000758"
+      ]
+    },
+    {
+      "id": "general-0104",
+      "split": "test",
+      "query": "Git",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005674",
+      "category": "README",
+      "output_path": "images/0000/000000005674.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000005674"
+      ]
+    },
+    {
+      "id": "general-0105",
+      "split": "test",
+      "query": "魔仙王子游乐 可是这雨我又有什么关系 可是这雨我又有什么瓜系",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000003292",
+      "category": "YouLe 魔仙王子游乐",
+      "output_path": "images/0000/000000003292.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003292"
+      ]
+    },
+    {
+      "id": "general-0106",
+      "split": "test",
+      "query": "可爱毛绒玩具",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005821",
+      "category": "微信网友贡献表情包 暂存 有时间慢慢整理",
+      "output_path": "images/0000/000000005821.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005821"
+      ]
+    },
+    {
+      "id": "general-0107",
+      "split": "validation",
+      "query": "饮茶哥 happy下不用做那么多",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000005008",
+      "category": "TeaBoy 饮茶哥",
+      "output_path": "images/0000/000000005008.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005008"
+      ]
+    },
+    {
+      "id": "general-0108",
+      "split": "test",
+      "query": "鱼缸",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000003774",
+      "category": "Doraemon 哆啦A梦",
+      "output_path": "images/0000/000000003774.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003774"
+      ]
+    },
+    {
+      "id": "general-0109",
+      "split": "validation",
+      "query": "沙雕情侣头像 钢铁侠",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000003844",
+      "category": "059 Couple Head 沙雕情侣头像",
+      "output_path": "images/0000/000000003844.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003844"
+      ]
+    },
+    {
+      "id": "general-0110",
+      "split": "test",
+      "query": "竹编帽子",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005468",
+      "category": "TheGegenerate 不良人",
+      "output_path": "images/0000/000000005468.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005468"
+      ]
+    },
+    {
+      "id": "general-0111",
+      "split": "validation",
+      "query": "开心鸭 我错了鸭",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000003815",
+      "category": "HappyDuck 开心鸭",
+      "output_path": "images/0000/000000003815.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003815"
+      ]
+    },
+    {
+      "id": "general-0112",
+      "split": "validation",
+      "query": "黄仁勋 战争机器",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000005556",
+      "category": "JensenHuang 黄仁勋🧩",
+      "output_path": "images/0000/000000005556.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005556"
+      ]
+    },
+    {
+      "id": "general-0113",
+      "split": "validation",
+      "query": "卡通帽",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000001192",
+      "category": "Green Hat绿帽子🖼",
+      "output_path": "images/0000/000000001192.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000001192"
+      ]
+    },
+    {
+      "id": "general-0114",
+      "split": "validation",
+      "query": "养乐多",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005552",
+      "category": "JensenHuang 黄仁勋🧩",
+      "output_path": "images/0000/000000005552.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005552"
+      ]
+    },
+    {
+      "id": "general-0115",
+      "split": "validation",
+      "query": "不整了不整了",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000003467",
+      "category": "CatEveryday 猫咪日常",
+      "output_path": "images/0000/000000003467.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003467"
+      ]
+    },
+    {
+      "id": "general-0116",
+      "split": "test",
+      "query": "en OI",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000005664",
+      "category": "109 Opossum 负鼠",
+      "output_path": "images/0000/000000005664.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005664"
+      ]
+    },
+    {
+      "id": "general-0117",
+      "split": "test",
+      "query": "出道",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000004937",
+      "category": "Yangchaoyue 杨超越",
+      "output_path": "images/0000/000000004937.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004937"
+      ]
+    },
+    {
+      "id": "general-0118",
+      "split": "validation",
+      "query": "快拍我！ 一",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000003248",
+      "category": "Altman 奥特曼",
+      "output_path": "images/0000/000000003248.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000003248"
+      ]
+    },
+    {
+      "id": "general-0119",
+      "split": "test",
+      "query": "红色手套",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005448",
+      "category": "p5r 女神异闻录",
+      "output_path": "images/0000/000000005448.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005448"
+      ]
+    },
+    {
+      "id": "general-0120",
+      "split": "test",
+      "query": "0 C",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000001665",
+      "category": "Penguin 沙雕企鹅🐧",
+      "output_path": "images/0000/000000001665.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000001665"
+      ]
+    },
+    {
+      "id": "general-0121",
+      "split": "validation",
+      "query": "新冠",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000004096",
+      "category": "Trump 特朗普",
+      "output_path": "images/0000/000000004096.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004096"
+      ]
+    },
+    {
+      "id": "general-0122",
+      "split": "test",
+      "query": "Levi Hanji 进击的巨人 利威尔韩吉",
+      "kind": "bilingual",
+      "image_id": "chinesebqb:000000004754",
+      "category": "AttackOnTitan 进击的巨人",
+      "output_path": "images/0000/000000004754.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004754"
+      ]
+    },
+    {
+      "id": "general-0123",
+      "split": "test",
+      "query": "特朗普 也许这就是人生吧",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000004101",
+      "category": "Trump 特朗普",
+      "output_path": "images/0000/000000004101.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004101"
+      ]
+    },
+    {
+      "id": "general-0124",
+      "split": "validation",
+      "query": "滑稽大佬 呆若木稽降智打击",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000000122",
+      "category": "Funny 滑稽大佬😏",
+      "output_path": "images/0000/000000000122.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000000122"
+      ]
+    },
+    {
+      "id": "general-0125",
+      "split": "validation",
+      "query": "小猪佩奇 溜了溜了",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000000766",
+      "category": "PigPecs 小猪佩奇👑",
+      "output_path": "images/0000/000000000766.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000000766"
+      ]
+    },
+    {
+      "id": "general-0126",
+      "split": "test",
+      "query": "0 O A 1",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000003746",
+      "category": "AllHeart 全是心心",
+      "output_path": "images/0000/000000003746.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003746"
+      ]
+    },
+    {
+      "id": "general-0127",
+      "split": "validation",
+      "query": "抽象图形",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005765",
+      "category": "docs images",
+      "output_path": "images/0000/000000005765.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005765"
+      ]
+    },
+    {
+      "id": "general-0128",
+      "split": "validation",
+      "query": "所以我要喜欢十个 喜欢一个人太累了",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000003668",
+      "category": "CatEyesThreeSisters 猫眼三姐妹",
+      "output_path": "images/0000/000000003668.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003668"
+      ]
+    },
+    {
+      "id": "general-0129",
+      "split": "test",
+      "query": "哆啦A梦 抱抱",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000003771",
+      "category": "Doraemon 哆啦A梦",
+      "output_path": "images/0000/000000003771.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003771"
+      ]
+    },
+    {
+      "id": "general-0130",
+      "split": "test",
+      "query": "毯子",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000000449",
+      "category": "Hamster 仓鼠🐹",
+      "output_path": "images/0000/000000000449.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000000449"
+      ]
+    },
+    {
+      "id": "general-0131",
+      "split": "validation",
+      "query": "这个人好帅！ 米米 8",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000002383",
+      "category": "WhiteVillain 白色小人👶🏻",
+      "output_path": "images/0000/000000002383.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000002383"
+      ]
+    },
+    {
+      "id": "general-0132",
+      "split": "validation",
+      "query": "business",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000004118",
+      "category": "Makeding 马克丁🐎",
+      "output_path": "images/0000/000000004118.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004118"
+      ]
+    },
+    {
+      "id": "general-0133",
+      "split": "test",
+      "query": "暴怒 我绝对不会原谅你的",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000004210",
+      "category": "辉夜大小姐🎀",
+      "output_path": "images/0000/000000004210.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004210"
+      ]
+    },
+    {
+      "id": "general-0134",
+      "split": "test",
+      "query": "到时候派大星还你 借我20喝奶茶 在吗？",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000003448",
+      "category": "SpongeBob 海绵宝宝",
+      "output_path": "images/0000/000000003448.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003448"
+      ]
+    },
+    {
+      "id": "general-0135",
+      "split": "test",
+      "query": "黑色眼睛",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005484",
+      "category": "ChainsawMan 电锯人",
+      "output_path": "images/0000/000000005484.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005484"
+      ]
+    },
+    {
+      "id": "general-0136",
+      "split": "test",
+      "query": "你花手摇不过我",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000004708",
+      "category": "GuiMie 鬼灭之刃",
+      "output_path": "images/0000/000000004708.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004708"
+      ]
+    },
+    {
+      "id": "general-0137",
+      "split": "validation",
+      "query": "你觉得我们人民警察会 相信你说的鬼话吗？ シロなぁ! まぁ!",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000004207",
+      "category": "辉夜大小姐🎀",
+      "output_path": "images/0000/000000004207.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004207"
+      ]
+    },
+    {
+      "id": "general-0138",
+      "split": "validation",
+      "query": "床边",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000000022",
+      "category": "Contribution 贡献 万恶vtb",
+      "output_path": "images/0000/000000000022.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000000022"
+      ]
+    },
+    {
+      "id": "general-0139",
+      "split": "validation",
+      "query": " blank",
+      "kind": "bilingual",
+      "image_id": "chinesebqb:000000005787",
+      "category": "themes landscape source fancybox",
+      "output_path": "images/0000/000000005787.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005787"
+      ]
+    },
+    {
+      "id": "general-0140",
+      "split": "test",
+      "query": "GIFSBOON GTFsB:O.OM GTEsBC.D. GTFSBDI",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000000716",
+      "category": "Dog 狗🐶",
+      "output_path": "images/0000/000000000716.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000000716"
+      ]
+    },
+    {
+      "id": "general-0141",
+      "split": "validation",
+      "query": "我是不是 你的小尊",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000001399",
+      "category": "Emoji 表情符号",
+      "output_path": "images/0000/000000001399.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000001399"
+      ]
+    },
+    {
+      "id": "general-0142",
+      "split": "test",
+      "query": "实在受不了把眼珠子挖出来 minatiot",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000005187",
+      "category": "LuoXiang 罗翔",
+      "output_path": "images/0000/000000005187.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005187"
+      ]
+    },
+    {
+      "id": "general-0143",
+      "split": "validation",
+      "query": "皮卡丘 住嘴",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000002945",
+      "category": "Pikachu 皮卡丘",
+      "output_path": "images/0000/000000002945.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000002945"
+      ]
+    },
+    {
+      "id": "general-0144",
+      "split": "test",
+      "query": "高冷表情包",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000004732",
+      "category": "WuGang 吴刚",
+      "output_path": "images/0000/000000004732.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004732"
+      ]
+    },
+    {
+      "id": "general-0145",
+      "split": "test",
+      "query": "本王要退寝了没事就退下吧",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000000036",
+      "category": "Contribution 贡献",
+      "output_path": "images/0000/000000000036.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000000036"
+      ]
+    },
+    {
+      "id": "general-0146",
+      "split": "validation",
+      "query": "人生哲理",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000004157",
+      "category": "NegroCarryingACoffin 黑人抬棺",
+      "output_path": "images/0000/000000004157.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004157"
+      ]
+    },
+    {
+      "id": "general-0147",
+      "split": "test",
+      "query": "小叮当",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000003779",
+      "category": "Doraemon 哆啦A梦",
+      "output_path": "images/0000/000000003779.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003779"
+      ]
+    },
+    {
+      "id": "general-0148",
+      "split": "validation",
+      "query": "腾讯与老干妈 企鹅取辣椒酱",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000004255",
+      "category": "腾讯与老千妈",
+      "output_path": "images/0000/000000004255.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004255"
+      ]
+    },
+    {
+      "id": "general-0149",
+      "split": "validation",
+      "query": "中国春节 给您拜回去",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000004785",
+      "category": "ChineseNewYear 中国春节",
+      "output_path": "images/0000/000000004785.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004785"
+      ]
+    },
+    {
+      "id": "general-0150",
+      "split": "validation",
+      "query": "黄色卡片",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000004170",
+      "category": "Aqua阿库娅",
+      "output_path": "images/0000/000000004170.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004170"
+      ]
+    },
+    {
+      "id": "general-0151",
+      "split": "test",
+      "query": "我还没有男朋友哦 Na 日 可爱男孩纸 我还没有男朋友哦",
+      "kind": "bilingual",
+      "image_id": "chinesebqb:000000000381",
+      "category": "CuteBoy 可爱男孩纸👶",
+      "output_path": "images/0000/000000000381.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000000381"
+      ]
+    },
+    {
+      "id": "general-0152",
+      "split": "validation",
+      "query": "农业",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000004993",
+      "category": "YuanLongping 袁隆平",
+      "output_path": "images/0000/000000004993.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004993"
+      ]
+    },
+    {
+      "id": "general-0153",
+      "split": "test",
+      "query": "用炎锯 对他 吧",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000005485",
+      "category": "ChainsawMan 电锯人",
+      "output_path": "images/0000/000000005485.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005485"
+      ]
+    },
+    {
+      "id": "general-0154",
+      "split": "validation",
+      "query": "快起床陪我玩鸭",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000003818",
+      "category": "HappyDuck 开心鸭",
+      "output_path": "images/0000/000000003818.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003818"
+      ]
+    },
+    {
+      "id": "general-0155",
+      "split": "test",
+      "query": "A片",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000001482",
+      "category": "SuperHeroes 超级英雄们👤",
+      "output_path": "images/0000/000000001482.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000001482"
+      ]
+    },
+    {
+      "id": "general-0156",
+      "split": "validation",
+      "query": "程序员专属表情包 15",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000000052",
+      "category": "Contribution 贡献",
+      "output_path": "images/0000/000000000052.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000000052"
+      ]
+    },
+    {
+      "id": "general-0157",
+      "split": "validation",
+      "query": "汪蛋 摇摆",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000001133",
+      "category": "WangEgg 汪蛋🥚",
+      "output_path": "images/0000/000000001133.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000001133"
+      ]
+    },
+    {
+      "id": "general-0158",
+      "split": "test",
+      "query": "魔仙王子游乐 狂浪一笑",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000003300",
+      "category": "YouLe 魔仙王子游乐",
+      "output_path": "images/0000/000000003300.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003300"
+      ]
+    },
+    {
+      "id": "general-0159",
+      "split": "validation",
+      "query": "接化发 谭元形意太批門",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000004689",
+      "category": "mabaoguo 马保国",
+      "output_path": "images/0000/000000004689.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004689"
+      ]
+    },
+    {
+      "id": "general-0160",
+      "split": "test",
+      "query": "心心 给你看看我的小心心",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000003741",
+      "category": "AllHeart 全是心心",
+      "output_path": "images/0000/000000003741.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003741"
+      ]
+    },
+    {
+      "id": "general-0161",
+      "split": "test",
+      "query": "CUSU",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000003475",
+      "category": "AntiHongKongIndependence 反港独",
+      "output_path": "images/0000/000000003475.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003475"
+      ]
+    },
+    {
+      "id": "general-0162",
+      "split": "test",
+      "query": "好兄弟",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000001370",
+      "category": "Emoji 表情符号",
+      "output_path": "images/0000/000000001370.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000001370"
+      ]
+    },
+    {
+      "id": "general-0163",
+      "split": "validation",
+      "query": "求你了",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000001378",
+      "category": "Emoji 表情符号",
+      "output_path": "images/0000/000000001378.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000001378"
+      ]
+    },
+    {
+      "id": "general-0164",
+      "split": "test",
+      "query": "蚂蚁",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005735",
+      "category": "chinesebqb md PaiYiPai 微信拍一拍👋 assets",
+      "output_path": "images/0000/000000005735.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005735"
+      ]
+    },
+    {
+      "id": "general-0165",
+      "split": "test",
+      "query": "甄嬛传 都让我觉得无比恶心",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000005547",
+      "category": "EmpressesInThePalace 甄嬛传💃",
+      "output_path": "images/0000/000000005547.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005547"
+      ]
+    },
+    {
+      "id": "general-0166",
+      "split": "test",
+      "query": "想上天",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000002511",
+      "category": "WhiteVillain 白色小人👶🏻",
+      "output_path": "images/0000/000000002511.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000002511"
+      ]
+    },
+    {
+      "id": "general-0167",
+      "split": "test",
+      "query": "喷火王人",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000001626",
+      "category": "Turtle 乌龟🐢",
+      "output_path": "images/0000/000000001626.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000001626"
+      ]
+    },
+    {
+      "id": "general-0168",
+      "split": "test",
+      "query": "马克丁 思杰马克丁你们别玩得太过分",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000004115",
+      "category": "Makeding 马克丁🐎",
+      "output_path": "images/0000/000000004115.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004115"
+      ]
+    },
+    {
+      "id": "general-0169",
+      "split": "test",
+      "query": "消防员制服",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005560",
+      "category": "JensenHuang 黄仁勋🧩",
+      "output_path": "images/0000/000000005560.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005560"
+      ]
+    },
+    {
+      "id": "general-0170",
+      "split": "test",
+      "query": "之 2",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000001161",
+      "category": "WangEgg 汪蛋🥚",
+      "output_path": "images/0000/000000001161.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000001161"
+      ]
+    },
+    {
+      "id": "general-0171",
+      "split": "validation",
+      "query": "开心鸭 气到发胖",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000003821",
+      "category": "HappyDuck 开心鸭",
+      "output_path": "images/0000/000000003821.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003821"
+      ]
+    },
+    {
+      "id": "general-0172",
+      "split": "validation",
+      "query": "居然要卖这么贵 rouru 还要不要阶级友谊啦",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000005415",
+      "category": "Tu 那年那兔那些事",
+      "output_path": "images/0000/000000005415.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000005415"
+      ]
+    },
+    {
+      "id": "general-0173",
+      "split": "validation",
+      "query": "@月",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000003311",
+      "category": "WhatToWear 穿什么",
+      "output_path": "images/0000/000000003311.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000003311"
+      ]
+    },
+    {
+      "id": "general-0174",
+      "split": "validation",
+      "query": "腾讯与老干妈 我是一边吃辣椒一边检查公章的憨憨企鹅",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000004242",
+      "category": "腾讯与老千妈",
+      "output_path": "images/0000/000000004242.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004242"
+      ]
+    },
+    {
+      "id": "general-0175",
+      "split": "validation",
+      "query": "Intel标志",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000004125",
+      "category": "Makeding 马克丁🐎",
+      "output_path": "images/0000/000000004125.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004125"
+      ]
+    },
+    {
+      "id": "general-0176",
+      "split": "validation",
+      "query": "程序员 Star皆空",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000001459",
+      "category": "Programmer 程序员",
+      "output_path": "images/0000/000000001459.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000001459"
+      ]
+    },
+    {
+      "id": "general-0177",
+      "split": "validation",
+      "query": "愤怒的背景",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005104",
+      "category": "LetTheBulletsFly 让子弹飞",
+      "output_path": "images/0000/000000005104.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005104"
+      ]
+    },
+    {
+      "id": "general-0178",
+      "split": "validation",
+      "query": "冠状病毒 莫挨老子我是武汉人",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000003833",
+      "category": "058 2020Coronavirus 冠状病毒",
+      "output_path": "images/0000/000000003833.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003833"
+      ]
+    },
+    {
+      "id": "general-0179",
+      "split": "test",
+      "query": "金发角色",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000003842",
+      "category": "059 Couple Head 沙雕情侣头像",
+      "output_path": "images/0000/000000003842.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003842"
+      ]
+    },
+    {
+      "id": "general-0180",
+      "split": "test",
+      "query": "导演角度",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005203",
+      "category": "LiAn 李安",
+      "output_path": "images/0000/000000005203.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005203"
+      ]
+    },
+    {
+      "id": "general-0181",
+      "split": "test",
+      "query": "嘟嘟嘟...对方正在睡梦中 6",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000003544",
+      "category": "Call 打电话",
+      "output_path": "images/0000/000000003544.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003544"
+      ]
+    },
+    {
+      "id": "general-0182",
+      "split": "test",
+      "query": "开心时刻",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005767",
+      "category": "docs images",
+      "output_path": "images/0000/000000005767.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005767"
+      ]
+    },
+    {
+      "id": "general-0183",
+      "split": "test",
+      "query": "假笑男孩 假笑霸道总裁",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000000430",
+      "category": "SmirkBoy 假笑男孩👦",
+      "output_path": "images/0000/000000000430.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000000430"
+      ]
+    },
+    {
+      "id": "general-0184",
+      "split": "test",
+      "query": "对方拍了拍你",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000004229",
+      "category": "PaiYiPai 微信拍一拍👋",
+      "output_path": "images/0000/000000004229.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004229"
+      ]
+    },
+    {
+      "id": "general-0185",
+      "split": "validation",
+      "query": "我再也不给你打定话了！哼！ ろ",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000003553",
+      "category": "Call 打电话",
+      "output_path": "images/0000/000000003553.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003553"
+      ]
+    },
+    {
+      "id": "general-0186",
+      "split": "validation",
+      "query": "做做啊做",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005010",
+      "category": "TeaBoy 饮茶哥",
+      "output_path": "images/0000/000000005010.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005010"
+      ]
+    },
+    {
+      "id": "general-0187",
+      "split": "test",
+      "query": "黑神话悟空 我来助你",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000005566",
+      "category": "105 BlackMythWuKong 黑神话悟空🐒",
+      "output_path": "images/0000/000000005566.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005566"
+      ]
+    },
+    {
+      "id": "general-0188",
+      "split": "validation",
+      "query": "树干",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000000409",
+      "category": "SmirkBoy 假笑男孩👦",
+      "output_path": "images/0000/000000000409.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000000409"
+      ]
+    },
+    {
+      "id": "general-0189",
+      "split": "validation",
+      "query": "李逵 黑旋風",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000004278",
+      "category": "BrotherGui 兄贵哲学",
+      "output_path": "images/0000/000000004278.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004278"
+      ]
+    },
+    {
+      "id": "general-0190",
+      "split": "test",
+      "query": "强颜欢笑",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000000709",
+      "category": "Dog 狗🐶",
+      "output_path": "images/0000/000000000709.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000000709"
+      ]
+    },
+    {
+      "id": "general-0191",
+      "split": "test",
+      "query": "变胖",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005367",
+      "category": "NationalDay 国庆节",
+      "output_path": "images/0000/000000005367.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005367"
+      ]
+    },
+    {
+      "id": "general-0192",
+      "split": "test",
+      "query": "是我停止了时间 JOJO的奇妙冒险 是我停止了时间",
+      "kind": "bilingual",
+      "image_id": "chinesebqb:000000004186",
+      "category": "JOJO的奇妙冒险",
+      "output_path": "images/0000/000000004186.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004186"
+      ]
+    },
+    {
+      "id": "general-0193",
+      "split": "validation",
+      "query": "什么除了智力低于平均值以及幸运是属于最低等级之外",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000004168",
+      "category": "Aqua阿库娅",
+      "output_path": "images/0000/000000004168.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004168"
+      ]
+    },
+    {
+      "id": "general-0194",
+      "split": "validation",
+      "query": "webwxgetmsgimg 3",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000001600",
+      "category": "Chicken 小幺鸡🐔",
+      "output_path": "images/0000/000000001600.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000001600"
+      ]
+    },
+    {
+      "id": "general-0195",
+      "split": "validation",
+      "query": "webwxgetmsgimg 66",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000005814",
+      "category": "微信网友贡献表情包 暂存 有时间慢慢整理",
+      "output_path": "images/0000/000000005814.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005814"
+      ]
+    },
+    {
+      "id": "general-0196",
+      "split": "validation",
+      "query": "封面上瘾",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005444",
+      "category": "p5r 女神异闻录",
+      "output_path": "images/0000/000000005444.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005444"
+      ]
+    },
+    {
+      "id": "general-0197",
+      "split": "validation",
+      "query": "哭唧唧 商 酒",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000001334",
+      "category": "SuDaqiang 苏大强👴",
+      "output_path": "images/0000/000000001334.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000001334"
+      ]
+    },
+    {
+      "id": "general-0198",
+      "split": "validation",
+      "query": "我也抢不到 静静的看群里发红包 喝杯奶茶",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000004820",
+      "category": "ChineseNewYear 中国春节",
+      "output_path": "images/0000/000000004820.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004820"
+      ]
+    },
+    {
+      "id": "general-0199",
+      "split": "validation",
+      "query": "杰尼龟 你的心像石头",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000003608",
+      "category": "Squirtle 杰尼龟",
+      "output_path": "images/0000/000000003608.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003608"
+      ]
+    },
+    {
+      "id": "general-0200",
+      "split": "validation",
+      "query": "不良坛",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005482",
+      "category": "TheGegenerate 不良人",
+      "output_path": "images/0000/000000005482.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005482"
+      ]
+    },
+    {
+      "id": "general-0201",
+      "split": "validation",
+      "query": "我不饿",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000005549",
+      "category": "EmpressesInThePalace 甄嬛传💃",
+      "output_path": "images/0000/000000005549.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005549"
+      ]
+    },
+    {
+      "id": "general-0202",
+      "split": "validation",
+      "query": "蓝色元素",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000004942",
+      "category": "Yangchaoyue 杨超越",
+      "output_path": "images/0000/000000004942.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004942"
+      ]
+    },
+    {
+      "id": "general-0203",
+      "split": "test",
+      "query": "MDT",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000001803",
+      "category": "Penguin 沙雕企鹅🐧",
+      "output_path": "images/0000/000000001803.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000001803"
+      ]
+    },
+    {
+      "id": "general-0204",
+      "split": "validation",
+      "query": "舞台表演者",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000004063",
+      "category": "CaiXvKun 蔡徐坤🏀",
+      "output_path": "images/0000/000000004063.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004063"
+      ]
+    },
+    {
+      "id": "general-0205",
+      "split": "validation",
+      "query": "紧张的男人",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005211",
+      "category": "LiAn 李安",
+      "output_path": "images/0000/000000005211.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005211"
+      ]
+    },
+    {
+      "id": "general-0206",
+      "split": "test",
+      "query": "网络迷因",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000000416",
+      "category": "SmirkBoy 假笑男孩👦",
+      "output_path": "images/0000/000000000416.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000000416"
+      ]
+    },
+    {
+      "id": "general-0207",
+      "split": "validation",
+      "query": "问过自己配不配了吗？",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000000672",
+      "category": "Cat 是喵星人啦🐱",
+      "output_path": "images/0000/000000000672.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000000672"
+      ]
+    },
+    {
+      "id": "general-0208",
+      "split": "validation",
+      "query": "我们已经报警了 力 方 5",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000005159",
+      "category": "LuoXiang 罗翔",
+      "output_path": "images/0000/000000005159.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000005159"
+      ]
+    },
+    {
+      "id": "general-0209",
+      "split": "test",
+      "query": "精华",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005703",
+      "category": "chinesebqb md Funny 滑稽大佬😏 assets",
+      "output_path": "images/0000/000000005703.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005703"
+      ]
+    },
+    {
+      "id": "general-0210",
+      "split": "validation",
+      "query": "不好的倾向",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005001",
+      "category": "YuanLongping 袁隆平",
+      "output_path": "images/0000/000000005001.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005001"
+      ]
+    },
+    {
+      "id": "general-0211",
+      "split": "validation",
+      "query": "熊本熊 礼物呢",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000000502",
+      "category": "KumamotoBear 熊本熊🐻",
+      "output_path": "images/0000/000000000502.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000000502"
+      ]
+    },
+    {
+      "id": "general-0212",
+      "split": "test",
+      "query": "~滑水",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000005033",
+      "category": "SailorMoon 美少女战士",
+      "output_path": "images/0000/000000005033.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000005033"
+      ]
+    },
+    {
+      "id": "general-0213",
+      "split": "test",
+      "query": "乌龟 暗香王八",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000001617",
+      "category": "Turtle 乌龟🐢",
+      "output_path": "images/0000/000000001617.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000001617"
+      ]
+    },
+    {
+      "id": "general-0214",
+      "split": "test",
+      "query": "玩原神半年 玩原神10天 的玩家 奇趣杂游",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000005320",
+      "category": "GenShin 原神",
+      "output_path": "images/0000/000000005320.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005320"
+      ]
+    },
+    {
+      "id": "general-0215",
+      "split": "validation",
+      "query": "生活感悟",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000004997",
+      "category": "YuanLongping 袁隆平",
+      "output_path": "images/0000/000000004997.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004997"
+      ]
+    },
+    {
+      "id": "general-0216",
+      "split": "validation",
+      "query": "洋葱王八",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000001634",
+      "category": "Turtle 乌龟🐢",
+      "output_path": "images/0000/000000001634.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000001634"
+      ]
+    },
+    {
+      "id": "general-0217",
+      "split": "validation",
+      "query": "视频编辑",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005706",
+      "category": "chinesebqb md Makeding 马克丁🐎 assets",
+      "output_path": "images/0000/000000005706.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005706"
+      ]
+    },
+    {
+      "id": "general-0218",
+      "split": "validation",
+      "query": "日常趣事",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000003809",
+      "category": "HappyDuck 开心鸭",
+      "output_path": "images/0000/000000003809.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003809"
+      ]
+    },
+    {
+      "id": "general-0219",
+      "split": "validation",
+      "query": "么么哒 円",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000003492",
+      "category": "Call 打电话",
+      "output_path": "images/0000/000000003492.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003492"
+      ]
+    },
+    {
+      "id": "general-0220",
+      "split": "validation",
+      "query": "法考 他死了我才开心他不死我会难过 Judicial Evamination",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000005195",
+      "category": "LuoXiang 罗翔",
+      "output_path": "images/0000/000000005195.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005195"
+      ]
+    },
+    {
+      "id": "general-0221",
+      "split": "validation",
+      "query": "亮剑 你小子就没你不敢干的",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000003439",
+      "category": "ShowSword亮剑",
+      "output_path": "images/0000/000000003439.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000003439"
+      ]
+    },
+    {
+      "id": "general-0222",
+      "split": "test",
+      "query": "咖啡馆",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005515",
+      "category": "Friends 老友记",
+      "output_path": "images/0000/000000005515.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005515"
+      ]
+    },
+    {
+      "id": "general-0223",
+      "split": "test",
+      "query": "眼不见为净 6dd57921ly1ghenwqkjx3j20aq0afdgr",
+      "kind": "bilingual",
+      "image_id": "chinesebqb:000000000026",
+      "category": "Contribution 贡献 万恶vtb",
+      "output_path": "images/0000/000000000026.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000000026"
+      ]
+    },
+    {
+      "id": "general-0224",
+      "split": "test",
+      "query": "狗 我来啦 接住",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000000739",
+      "category": "Dog 狗🐶",
+      "output_path": "images/0000/000000000739.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000000739"
+      ]
+    },
+    {
+      "id": "general-0225",
+      "split": "validation",
+      "query": "全拔了饿死这些傻逼",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000004988",
+      "category": "YuanLongping 袁隆平",
+      "output_path": "images/0000/000000004988.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004988"
+      ]
+    },
+    {
+      "id": "general-0226",
+      "split": "test",
+      "query": "つ 11",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000003772",
+      "category": "Doraemon 哆啦A梦",
+      "output_path": "images/0000/000000003772.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003772"
+      ]
+    },
+    {
+      "id": "general-0227",
+      "split": "validation",
+      "query": "张翰 没救了没救了",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000002983",
+      "category": "HanZhang 张翰",
+      "output_path": "images/0000/000000002983.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000002983"
+      ]
+    },
+    {
+      "id": "general-0228",
+      "split": "test",
+      "query": "再说吧",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000003638",
+      "category": "CatEyesThreeSisters 猫眼三姐妹",
+      "output_path": "images/0000/000000003638.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000003638"
+      ]
+    },
+    {
+      "id": "general-0229",
+      "split": "validation",
+      "query": "加入QQ群 group",
+      "kind": "bilingual",
+      "image_id": "chinesebqb:000000005697",
+      "category": "chinesebqb md readme chinesebqb assets",
+      "output_path": "images/0000/000000005697.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005697"
+      ]
+    },
+    {
+      "id": "general-0230",
+      "split": "test",
+      "query": "蓝色头发的角色",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000004855",
+      "category": "Wuliuqi 刺客伍六七",
+      "output_path": "images/0000/000000004855.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004855"
+      ]
+    },
+    {
+      "id": "general-0231",
+      "split": "validation",
+      "query": "假笑男孩 假笑溜了",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000000427",
+      "category": "SmirkBoy 假笑男孩👦",
+      "output_path": "images/0000/000000000427.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000000427"
+      ]
+    },
+    {
+      "id": "general-0232",
+      "split": "test",
+      "query": "同福客栈 去哪儿了又胖了嘛",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000001313",
+      "category": "TongfuInn 同福客栈🏫",
+      "output_path": "images/0000/000000001313.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000001313"
+      ]
+    },
+    {
+      "id": "general-0233",
+      "split": "validation",
+      "query": "你小保底歪",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000005277",
+      "category": "GenShin 原神",
+      "output_path": "images/0000/000000005277.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005277"
+      ]
+    },
+    {
+      "id": "general-0234",
+      "split": "validation",
+      "query": "00021鸽子 一位冷酷的鸽子路过",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000001645",
+      "category": "Pigeon 鸽子🕊",
+      "output_path": "images/0000/000000001645.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000001645"
+      ]
+    },
+    {
+      "id": "general-0235",
+      "split": "validation",
+      "query": "西瓜图案",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000003381",
+      "category": "WhatToWear 穿什么",
+      "output_path": "images/0000/000000003381.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000003381"
+      ]
+    },
+    {
+      "id": "general-0236",
+      "split": "validation",
+      "query": "并排坐",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000002957",
+      "category": "XunLu 鲁迅",
+      "output_path": "images/0000/000000002957.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000002957"
+      ]
+    },
+    {
+      "id": "general-0237",
+      "split": "test",
+      "query": "中国春节 两只狗给大家拜年了",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000004795",
+      "category": "ChineseNewYear 中国春节",
+      "output_path": "images/0000/000000004795.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004795"
+      ]
+    },
+    {
+      "id": "general-0238",
+      "split": "validation",
+      "query": "开心鸭 对不起鸭",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000000482",
+      "category": "HappyDuck 开心鸭🐥",
+      "output_path": "images/0000/000000000482.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000000482"
+      ]
+    },
+    {
+      "id": "general-0239",
+      "split": "validation",
+      "query": "情感困扰",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000003304",
+      "category": "MatchstickMen 火柴人",
+      "output_path": "images/0000/000000003304.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000003304"
+      ]
+    },
+    {
+      "id": "general-0240",
+      "split": "validation",
+      "query": "眼睛睁大",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000001583",
+      "category": "Chicken 小幺鸡🐔",
+      "output_path": "images/0000/000000001583.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000001583"
+      ]
+    },
+    {
+      "id": "general-0241",
+      "split": "test",
+      "query": "动感十足",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000005788",
+      "category": "themes landscape source fancybox",
+      "output_path": "images/0000/000000005788.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000005788"
+      ]
+    },
+    {
+      "id": "general-0242",
+      "split": "validation",
+      "query": "位小可爱走过",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000000320",
+      "category": "CuteGirl 可爱的女孩纸👧",
+      "output_path": "images/0000/000000000320.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000000320"
+      ]
+    },
+    {
+      "id": "general-0243",
+      "split": "test",
+      "query": "我的父母 面对冠状病毒时 我吃了一份炸鸡时 @荧式没品笑话百科",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000003832",
+      "category": "058 2020Coronavirus 冠状病毒",
+      "output_path": "images/0000/000000003832.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003832"
+      ]
+    },
+    {
+      "id": "general-0244",
+      "split": "test",
+      "query": "玛奇朵",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000003452",
+      "category": "SpongeBob 海绵宝宝",
+      "output_path": "images/0000/000000003452.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003452"
+      ]
+    },
+    {
+      "id": "general-0245",
+      "split": "validation",
+      "query": "民众",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000003830",
+      "category": "058 2020Coronavirus 冠状病毒",
+      "output_path": "images/0000/000000003830.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003830"
+      ]
+    },
+    {
+      "id": "general-0246",
+      "split": "test",
+      "query": "舞台表演",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000002962",
+      "category": "Jacky 张学友",
+      "output_path": "images/0000/000000002962.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000002962"
+      ]
+    },
+    {
+      "id": "general-0247",
+      "split": "validation",
+      "query": "马保国 我大意啦没有闪",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000004690",
+      "category": "mabaoguo 马保国",
+      "output_path": "images/0000/000000004690.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004690"
+      ]
+    },
+    {
+      "id": "general-0248",
+      "split": "test",
+      "query": "生气的纸币",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000003449",
+      "category": "SpongeBob 海绵宝宝",
+      "output_path": "images/0000/000000003449.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003449"
+      ]
+    },
+    {
+      "id": "general-0249",
+      "split": "validation",
+      "query": "心形眼镜",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000003350",
+      "category": "WhatToWear 穿什么",
+      "output_path": "images/0000/000000003350.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000003350"
+      ]
+    },
+    {
+      "id": "general-0250",
+      "split": "test",
+      "query": "小鸟",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000001493",
+      "category": "Chicken 小幺鸡🐔",
+      "output_path": "images/0000/000000001493.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000001493"
+      ]
+    },
+    {
+      "id": "general-0251",
+      "split": "test",
+      "query": "让子弹飞 这不是欺负老实人吗",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000005101",
+      "category": "LetTheBulletsFly 让子弹飞",
+      "output_path": "images/0000/000000005101.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000005101"
+      ]
+    },
+    {
+      "id": "general-0252",
+      "split": "validation",
+      "query": "拽走小被几 !1！",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000000167",
+      "category": "Funny 滑稽大佬😏",
+      "output_path": "images/0000/000000000167.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000000167"
+      ]
+    },
+    {
+      "id": "general-0253",
+      "split": "test",
+      "query": "生气的图片",
+      "kind": "semantic_tag",
+      "image_id": "chinesebqb:000000004952",
+      "category": "Yangchaoyue 杨超越",
+      "output_path": "images/0000/000000004952.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000004952"
+      ]
+    },
+    {
+      "id": "general-0254",
+      "split": "validation",
+      "query": "想不想干? Judicial Exuminati 法考 不想干滚蛋 不想干滾蛋",
+      "kind": "ocr_exact",
+      "image_id": "chinesebqb:000000005140",
+      "category": "LuoXiang 罗翔",
+      "output_path": "images/0000/000000005140.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000005140"
+      ]
+    },
+    {
+      "id": "general-0255",
+      "split": "validation",
+      "query": "奇妙猫 性欲和色欲大幅度提升了",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000003881",
+      "category": "MurCat Mur猫😺",
+      "output_path": "images/0000/000000003881.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003881"
+      ]
+    },
+    {
+      "id": "general-0256",
+      "split": "validation",
+      "query": "海绵宝宝 在吗借我20喝奶茶到时海绵宝宝还你",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000003456",
+      "category": "SpongeBob 海绵宝宝",
+      "output_path": "images/0000/000000003456.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003456"
+      ]
+    },
+    {
+      "id": "general-0257",
+      "split": "test",
+      "query": "皮卡丘 敲桌子",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000002944",
+      "category": "Pikachu 皮卡丘",
+      "output_path": "images/0000/000000002944.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000002944"
+      ]
+    },
+    {
+      "id": "general-0258",
+      "split": "test",
+      "query": "开心鸭 带我玩鸭",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000000477",
+      "category": "HappyDuck 开心鸭🐥",
+      "output_path": "images/0000/000000000477.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000000477"
+      ]
+    },
+    {
+      "id": "general-0259",
+      "split": "test",
+      "query": "大学 海南大学还是你最成功",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000003634",
+      "category": "University大学",
+      "output_path": "images/0000/000000003634.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003634"
+      ]
+    },
+    {
+      "id": "general-0260",
+      "split": "validation",
+      "query": "猪 猪侧躺",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000000795",
+      "category": "Pig 猪🐖",
+      "output_path": "images/0000/000000000795.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000000795"
+      ]
+    },
+    {
+      "id": "general-0261",
+      "split": "test",
+      "query": "程序员 对方不想和你说话并向你扔了一堆BUG",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000001452",
+      "category": "Programmer 程序员",
+      "output_path": "images/0000/000000001452.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000001452"
+      ]
+    },
+    {
+      "id": "general-0262",
+      "split": "test",
+      "query": "滑稽大佬 喝咖啡 咖啡",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000000085",
+      "category": "Funny 滑稽大佬😏",
+      "output_path": "images/0000/000000000085.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000000085"
+      ]
+    },
+    {
+      "id": "general-0263",
+      "split": "test",
+      "query": "可爱男孩纸 感觉除了我全世界都在谈恋爱",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000000401",
+      "category": "CuteBoy 可爱男孩纸👶",
+      "output_path": "images/0000/000000000401.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000000401"
+      ]
+    },
+    {
+      "id": "general-0264",
+      "split": "test",
+      "query": "JOJO的奇妙冒险 今天老师检查发型",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000004196",
+      "category": "JOJO的奇妙冒险",
+      "output_path": "images/0000/000000004196.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004196"
+      ]
+    },
+    {
+      "id": "general-0265",
+      "split": "test",
+      "query": "王冰冰 是时候展现真正的技术了",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000004910",
+      "category": "Wangbingbing 王冰冰",
+      "output_path": "images/0000/000000004910.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004910"
+      ]
+    },
+    {
+      "id": "general-0266",
+      "split": "validation",
+      "query": "马保国 马保国钢铁侠",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000004700",
+      "category": "mabaoguo 马保国",
+      "output_path": "images/0000/000000004700.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000004700"
+      ]
+    },
+    {
+      "id": "general-0267",
+      "split": "validation",
+      "query": "刺客伍六七 怎么会有这样的设定",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000004838",
+      "category": "Wuliuqi 刺客伍六七",
+      "output_path": "images/0000/000000004838.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004838"
+      ]
+    },
+    {
+      "id": "general-0268",
+      "split": "test",
+      "query": "JOJO的奇妙冒险 内心情不自禁想要画画 岸边露伴 西北老汉",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000004204",
+      "category": "JOJO的奇妙冒险",
+      "output_path": "images/0000/000000004204.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004204"
+      ]
+    },
+    {
+      "id": "general-0269",
+      "split": "validation",
+      "query": "演奏 弹棉花",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000001125",
+      "category": "Playing 演奏🎻",
+      "output_path": "images/0000/000000001125.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000001125"
+      ]
+    },
+    {
+      "id": "general-0270",
+      "split": "validation",
+      "query": "老友记 真是个爱玩弄人心的贱人",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000005508",
+      "category": "Friends 老友记",
+      "output_path": "images/0000/000000005508.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005508"
+      ]
+    },
+    {
+      "id": "general-0271",
+      "split": "validation",
+      "query": "王冰冰 我接收不了",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000004887",
+      "category": "Wangbingbing 王冰冰",
+      "output_path": "images/0000/000000004887.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004887"
+      ]
+    },
+    {
+      "id": "general-0272",
+      "split": "validation",
+      "query": "狗 三只狗",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000000712",
+      "category": "Dog 狗🐶",
+      "output_path": "images/0000/000000000712.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000000712"
+      ]
+    },
+    {
+      "id": "general-0273",
+      "split": "validation",
+      "query": "王冰冰 oh你很拽诶",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000004858",
+      "category": "Wangbingbing 王冰冰",
+      "output_path": "images/0000/000000004858.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004858"
+      ]
+    },
+    {
+      "id": "general-0274",
+      "split": "validation",
+      "query": "同福客栈 吊吊吊",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000001242",
+      "category": "TongfuInn 同福客栈🏫",
+      "output_path": "images/0000/000000001242.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000001242"
+      ]
+    },
+    {
+      "id": "general-0275",
+      "split": "test",
+      "query": "芙莉莲 赠送的芙蓉王",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000005594",
+      "category": "106 Frieren 芙莉莲🪄",
+      "output_path": "images/0000/000000005594.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005594"
+      ]
+    },
+    {
+      "id": "general-0276",
+      "split": "test",
+      "query": "zhaoolee link",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000005785",
+      "category": "README",
+      "output_path": "images/0000/000000005785.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005785"
+      ]
+    },
+    {
+      "id": "general-0277",
+      "split": "validation",
+      "query": "绿帽子 绿帽子我们走",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000001173",
+      "category": "Green Hat绿帽子🖼",
+      "output_path": "images/0000/000000001173.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000001173"
+      ]
+    },
+    {
+      "id": "general-0278",
+      "split": "validation",
+      "query": "汪蛋 磕头",
+      "kind": "filename_exact",
+      "image_id": "chinesebqb:000000001148",
+      "category": "WangEgg 汪蛋🥚",
+      "output_path": "images/0000/000000001148.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000001148"
+      ]
+    },
+    {
+      "id": "general-0279",
+      "split": "test",
+      "query": "不是我干的～ 擅长捉弄的西片同学bilibili ",
+      "kind": "bilingual",
+      "image_id": "chinesebqb:000000005722",
+      "category": "chinesebqb md Aqua阿库娅 assets",
+      "output_path": "images/0000/000000005722.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005722"
+      ]
+    },
+    {
+      "id": "general-0280",
+      "split": "test",
+      "query": "N favicon 32x32 next",
+      "kind": "bilingual",
+      "image_id": "chinesebqb:000000005766",
+      "category": "docs images",
+      "output_path": "images/0000/000000005766.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005766"
+      ]
+    },
+    {
+      "id": "general-0281",
+      "split": "test",
+      "query": "你死定了 You're dead! 1 老友记 你死定了",
+      "kind": "bilingual",
+      "image_id": "chinesebqb:000000005516",
+      "category": "Friends 老友记",
+      "output_path": "images/0000/000000005516.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000005516"
+      ]
+    },
+    {
+      "id": "general-0282",
+      "split": "validation",
+      "query": "给IE一點尊重 国费量盗有E 浏览器 给IE一点尊重因为要是没有IE你们就无法下载这些浏览器了",
+      "kind": "bilingual",
+      "image_id": "chinesebqb:000000004076",
+      "category": "WebBrowser 浏览器",
+      "output_path": "images/0000/000000004076.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004076"
+      ]
+    },
+    {
+      "id": "general-0283",
+      "split": "test",
+      "query": "快点，我要去打排位 LAX DE RIDCE InE STONE 熊本熊 快点 我要去打排位",
+      "kind": "bilingual",
+      "image_id": "chinesebqb:000000000489",
+      "category": "KumamotoBear 熊本熊🐻",
+      "output_path": "images/0000/000000000489.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000000489"
+      ]
+    },
+    {
+      "id": "general-0284",
+      "split": "validation",
+      "query": "我是一名老师 Tmateacher 卜 5 夏洛特烦恼王老师 我是一名老师",
+      "kind": "bilingual",
+      "image_id": "chinesebqb:000000005243",
+      "category": "TeacherWang 夏洛特烦恼王老师",
+      "output_path": "images/0000/000000005243.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005243"
+      ]
+    },
+    {
+      "id": "general-0285",
+      "split": "test",
+      "query": "VOLUHR 4 webwxgetmsgimg 19",
+      "kind": "bilingual",
+      "image_id": "chinesebqb:000000005800",
+      "category": "微信网友贡献表情包 暂存 有时间慢慢整理",
+      "output_path": "images/0000/000000005800.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005800"
+      ]
+    },
+    {
+      "id": "general-0286",
+      "split": "validation",
+      "query": "脸 webwxgetmsgimg 79",
+      "kind": "bilingual",
+      "image_id": "chinesebqb:000000005822",
+      "category": "微信网友贡献表情包 暂存 有时间慢慢整理",
+      "output_path": "images/0000/000000005822.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005822"
+      ]
+    },
+    {
+      "id": "general-0287",
+      "split": "test",
+      "query": " icon",
+      "kind": "bilingual",
+      "image_id": "chinesebqb:000000005770",
+      "category": "root",
+      "output_path": "images/0000/000000005770.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005770"
+      ]
+    },
+    {
+      "id": "general-0288",
+      "split": "test",
+      "query": "N apple touch icon next",
+      "kind": "bilingual",
+      "image_id": "chinesebqb:000000005761",
+      "category": "docs images",
+      "output_path": "images/0000/000000005761.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005761"
+      ]
+    },
+    {
+      "id": "general-0289",
+      "split": "test",
+      "query": "WIXN (IOY NV CVO 一 芙莉莲 大喷菇机关枪",
+      "kind": "bilingual",
+      "image_id": "chinesebqb:000000005589",
+      "category": "106 Frieren 芙莉莲🪄",
+      "output_path": "images/0000/000000005589.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000005589"
+      ]
+    },
+    {
+      "id": "general-0290",
+      "split": "validation",
+      "query": "emmmm kP 鹦鹉 emmmm",
+      "kind": "bilingual",
+      "image_id": "chinesebqb:000000000744",
+      "category": "Parrot 鹦鹉🐦",
+      "output_path": "images/0000/000000000744.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000000744"
+      ]
+    },
+    {
+      "id": "general-0291",
+      "split": "validation",
+      "query": "我的社交网站好友申请： Deletn 我：咳嗽了一声 Confirn Confrm Deiete 黑人抬棺 我咳嗽了一声我的社交",
+      "kind": "bilingual",
+      "image_id": "chinesebqb:000000004137",
+      "category": "NegroCarryingACoffin 黑人抬棺",
+      "output_path": "images/0000/000000004137.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004137"
+      ]
+    },
+    {
+      "id": "general-0292",
+      "split": "validation",
+      "query": "22 五业 9 Z TT 耳人 ",
+      "kind": "bilingual",
+      "image_id": "chinesebqb:000000000379",
+      "category": "CuteBoy 可爱男孩纸👶",
+      "output_path": "images/0000/000000000379.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000000379"
+      ]
+    },
+    {
+      "id": "general-0293",
+      "split": "validation",
+      "query": "我想通了 0IY爱奇艺 我们得建党 觉醒年代 我想通了我们得建党",
+      "kind": "bilingual",
+      "image_id": "chinesebqb:000000004977",
+      "category": "AgeOfAwakening 觉醒年代",
+      "output_path": "images/0000/000000004977.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000004977"
+      ]
+    },
+    {
+      "id": "general-0294",
+      "split": "test",
+      "query": "A 4 P 376c0ee1664a20ca",
+      "kind": "bilingual",
+      "image_id": "chinesebqb:000000000021",
+      "category": "Contribution 贡献 万恶vtb",
+      "output_path": "images/0000/000000000021.gif",
+      "relevant_image_ids": [
+        "chinesebqb:000000000021"
+      ]
+    },
+    {
+      "id": "general-0295",
+      "split": "validation",
+      "query": "他是个值得嫉妒的人 It's worth to be jealous about 李安 他是个值得嫉妒的人",
+      "kind": "bilingual",
+      "image_id": "chinesebqb:000000005225",
+      "category": "LiAn 李安",
+      "output_path": "images/0000/000000005225.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005225"
+      ]
+    },
+    {
+      "id": "general-0296",
+      "split": "validation",
+      "query": "FUK! 特朗普 fuck川普川建国",
+      "kind": "bilingual",
+      "image_id": "chinesebqb:000000004081",
+      "category": "Trump 特朗普",
+      "output_path": "images/0000/000000004081.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004081"
+      ]
+    },
+    {
+      "id": "general-0297",
+      "split": "test",
+      "query": "人怎 都讓貼 學生 妳了麽 滿 主牆 會民 貼别 #CUSU SNOISR huut 热 有指立有精文 同制立 招立国界 婚练造",
+      "kind": "bilingual",
+      "image_id": "chinesebqb:000000003476",
+      "category": "AntiHongKongIndependence 反港独",
+      "output_path": "images/0000/000000003476.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000003476"
+      ]
+    },
+    {
+      "id": "general-0298",
+      "split": "test",
+      "query": " 刺客伍六七 超痛致命打ji",
+      "kind": "bilingual",
+      "image_id": "chinesebqb:000000004852",
+      "category": "Wuliuqi 刺客伍六七",
+      "output_path": "images/0000/000000004852.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004852"
+      ]
+    },
+    {
+      "id": "general-0299",
+      "split": "validation",
+      "query": "好了 再拍就烦了 @g pyoui mothersleve ③ ",
+      "kind": "bilingual",
+      "image_id": "chinesebqb:000000004224",
+      "category": "PaiYiPai 微信拍一拍👋",
+      "output_path": "images/0000/000000004224.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000004224"
+      ]
+    },
+    {
+      "id": "general-0300",
+      "split": "validation",
+      "query": "她到底有没有穿内裤？ Reply746 Garrett Percell 4 months ago View all 61 rep",
+      "kind": "bilingual",
+      "image_id": "chinesebqb:000000005718",
+      "category": "chinesebqb md Aqua阿库娅 assets",
+      "output_path": "images/0000/000000005718.webp",
+      "relevant_image_ids": [
+        "chinesebqb:000000005718"
+      ]
+    }
+  ]
+}

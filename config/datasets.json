@@ -1,0 +1,29 @@
+{
+    "schema_version":  1,
+    "datasets":  [
+                     {
+                         "collection":  "ChineseBQB",
+                         "source_repository":  "zhaoolee/ChineseBQB",
+                         "index_jsonl":  "E:/emoji/processed-repositories/ChineseBQB/index.jsonl",
+                         "image_root":  "E:/emoji/processed-repositories/ChineseBQB",
+                         "image_base_url":  "https://raw.githubusercontent.com/zhaoolee/ChineseBQB/master",
+                         "image_path_field":  "original_path"
+                     },
+                     {
+                         "collection":  "doro",
+                         "source_repository":  "1143520/doro",
+                         "index_jsonl":  "E:/emoji/processed-repositories/doro/index.jsonl",
+                         "image_root":  "E:/emoji/processed-repositories/doro",
+                         "image_base_url":  "https://raw.githubusercontent.com/1143520/doro/main",
+                         "image_path_field":  "original_path"
+                     },
+                     {
+                         "collection":  "opossum-work-memes",
+                         "source_repository":  "local/opossum-work-memes",
+                         "index_jsonl":  "E:/emoji/processed-repositories/opossum-work-memes/index.jsonl",
+                         "image_root":  "E:/emoji/processed-repositories/opossum-work-memes",
+                         "image_base_url":  "/datasets/opossum-work-memes",
+                         "image_path_field":  "output_path"
+                     }
+                 ]
+}

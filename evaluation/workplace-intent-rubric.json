@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "frozen_queries": "workplace test + positive workplace test",
+  "grading": "候选 OCR/文件名/视觉文本命中 relevant_pattern 且不命中 exclude_pattern 时计为主题相关；这是独立于教师分数的可复现下界，不替代人工 0-3 级复核。",
+  "items": [
+    {"id":"test-01","relevant_pattern":"早八|早起|闹钟|起床|上班|上课","exclude_pattern":""},
+    {"id":"test-02","relevant_pattern":"工位|上班|灵魂|走神|麻木|肉体|发呆","exclude_pattern":""},
+    {"id":"test-03","relevant_pattern":"邮件|消息|通知|工作|心凉|焦虑|害怕","exclude_pattern":""},
+    {"id":"test-04","relevant_pattern":"需求|修改|改了|又改|返工|版本","exclude_pattern":""},
+    {"id":"test-05","relevant_pattern":"不想上班|不干|破班|辞职|拒绝|谁爱上","exclude_pattern":""},
+    {"id":"test-06","relevant_pattern":"资本家|老板|打工|搬砖|卖命|牛马|社畜","exclude_pattern":"动物|一匹马|一头牛"},
+    {"id":"test-07","relevant_pattern":"摸鱼|等下班|假装忙|装忙|下班|划水","exclude_pattern":""},
+    {"id":"test-08","relevant_pattern":"闹钟|起床|早起|上班|裂开|崩溃|痛苦","exclude_pattern":""},
+    {"id":"test-09","relevant_pattern":"放假|假期|休息|摸鱼|最后一天|最后一个下午","exclude_pattern":""},
+    {"id":"test-10","relevant_pattern":"下班|工牌|不工作|别联系|回家|自由","exclude_pattern":""},
+    {"id":"test-11","relevant_pattern":"开会|会上|会议|领导|骂骂咧咧|唯唯诺诺|抱怨","exclude_pattern":""},
+    {"id":"test-12","relevant_pattern":"绩效|考核|沟通|领导|紧张|汇报","exclude_pattern":""},
+    {"id":"test-13","relevant_pattern":"公司是我家|老板|公司|奉献|画饼|资本家|打工","exclude_pattern":""},
+    {"id":"test-14","relevant_pattern":"午休|休息|睡觉|上班|工作|不想动|痛苦","exclude_pattern":""},
+    {"id":"test-15","relevant_pattern":"准点下班|下班|到点|回家|不加班","exclude_pattern":""},
+    {"id":"pos-test-01","relevant_pattern":"感谢|谢谢|救火|帮忙|救命|辛苦","exclude_pattern":"没救|发火"},
+    {"id":"pos-test-02","relevant_pattern":"劳烦|麻烦|帮忙|跟进|处理|拜托","exclude_pattern":"好烦|麻烦得很"},
+    {"id":"pos-test-03","relevant_pattern":"收到|我来|搞定|处理|交给我|没问题","exclude_pattern":"搞砸|不干"},
+    {"id":"pos-test-04","relevant_pattern":"配合|默契|合作|搭档|队友|一致","exclude_pattern":""},
+    {"id":"pos-test-05","relevant_pattern":"干得漂亮|漂亮|很棒|优秀|厉害|棒棒","exclude_pattern":"长得漂亮|外貌"},
+    {"id":"pos-test-06","relevant_pattern":"交差|完成|搞定|结束|终于|做完|下班","exclude_pattern":""},
+    {"id":"pos-test-07","relevant_pattern":"工作顺利|顺利|加油|好运|祝|事事顺利","exclude_pattern":"不顺利|别工作"},
+    {"id":"pos-test-08","relevant_pattern":"麻烦|不好意思|抱歉|对不起|谢谢|歉意","exclude_pattern":"麻烦得很|好烦"},
+    {"id":"pos-test-09","relevant_pattern":"加活|又来活|工作量|反讽|无语|不满|谢谢老板|阴阳","exclude_pattern":"真诚感谢|合作愉快"},
+    {"id":"pos-test-10","relevant_pattern":"验收|通过|好消息|完成|成功|搞定|上线|恭喜","exclude_pattern":"没通过|失败|又改"}
+  ]
+}

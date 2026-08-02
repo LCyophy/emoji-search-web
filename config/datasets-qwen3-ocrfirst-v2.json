@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "datasets": [
+    {
+      "collection": "ChineseBQB",
+      "source_repository": "zhaoolee/ChineseBQB",
+      "index_jsonl": "E:/emoji/processed-repositories-qwen3-ocrfirst-v2/ChineseBQB/index.jsonl",
+      "image_root": "E:/emoji/processed-repositories-qwen3-ocrfirst-v2/ChineseBQB",
+      "image_base_url": "https://raw.githubusercontent.com/zhaoolee/ChineseBQB/master",
+      "image_path_field": "original_path"
+    },
+    {
+      "collection": "doro",
+      "source_repository": "1143520/doro",
+      "index_jsonl": "E:/emoji/processed-repositories-qwen3-ocrfirst-v2/doro/index.jsonl",
+      "image_root": "E:/emoji/processed-repositories-qwen3-ocrfirst-v2/doro",
+      "image_base_url": "https://raw.githubusercontent.com/1143520/doro/main",
+      "image_path_field": "original_path"
+    },
+    {
+      "collection": "opossum-work-memes",
+      "source_repository": "local/opossum-work-memes",
+      "index_jsonl": "E:/emoji/processed-repositories-qwen3-ocrfirst-v2/opossum-work-memes/index.jsonl",
+      "image_root": "E:/emoji/processed-repositories-qwen3-ocrfirst-v2/opossum-work-memes",
+      "image_base_url": "/datasets/opossum-work-memes",
+      "image_path_field": "output_path"
+    },
+    {
+      "collection": "AcFun-Emoji",
+      "source_repository": "local/AcFun-Emoji",
+      "index_jsonl": "E:/emoji/processed-repositories-qwen3-ocrfirst-v2/AcFun-Emoji/index.jsonl",
+      "image_root": "E:/emoji/processed-repositories-qwen3-ocrfirst-v2/AcFun-Emoji",
+      "image_base_url": "/datasets/AcFun-Emoji",
+      "image_path_field": "output_path"
+    },
+    {
+      "collection": "nailong-meme-generator",
+      "source_repository": "local/nailong-meme-generator",
+      "index_jsonl": "E:/emoji/processed-repositories-qwen3-ocrfirst-v2/nailong-meme-generator/index.jsonl",
+      "image_root": "E:/emoji/processed-repositories-qwen3-ocrfirst-v2/nailong-meme-generator",
+      "image_base_url": "/datasets/nailong-meme-generator",
+      "image_path_field": "output_path"
+    },
+    {
+      "collection": "Phoebe-Hub",
+      "source_repository": "local/Phoebe-Hub",
+      "index_jsonl": "E:/emoji/processed-repositories-qwen3-ocrfirst-v2/Phoebe-Hub/index.jsonl",
+      "image_root": "E:/emoji/processed-repositories-qwen3-ocrfirst-v2/Phoebe-Hub",
+      "image_base_url": "/datasets/Phoebe-Hub",
+      "image_path_field": "output_path"
+    }
+  ]
+}
